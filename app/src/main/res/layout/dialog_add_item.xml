@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#1E1E30">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Produce to Mandi"
+        android:textColor="#F0A500"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Name -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        app:boxStrokeColor="#F0A500"
+        app:hintTextColor="#F0A500"
+        android:layout_marginBottom="12dp">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etItemName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Name (e.g. Spinach)"
+            android:textColor="#F0F0F0"
+            android:textColorHint="#9090AA"
+            android:inputType="textCapWords" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Kannada name -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        app:boxStrokeColor="#F0A500"
+        app:hintTextColor="#F0A500"
+        android:layout_marginBottom="12dp">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etItemKannada"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ಕನ್ನಡ ಹೆಸರು (optional)"
+            android:textColor="#F0F0F0"
+            android:textColorHint="#9090AA" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Mandi price -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        app:boxStrokeColor="#F0A500"
+        app:hintTextColor="#F0A500"
+        android:layout_marginBottom="12dp">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etItemPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mandi Price (₹)"
+            android:textColor="#F0F0F0"
+            android:textColorHint="#9090AA"
+            android:inputType="numberDecimal" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Unit -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="UNIT"
+        android:textColor="#9090AA"
+        android:textSize="11sp"
+        android:letterSpacing="0.1"
+        android:layout_marginBottom="6dp" />
+
+    <RadioGroup
+        android:id="@+id/rgUnit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="12dp">
+
+        <RadioButton
+            android:id="@+id/rbKg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="per kg"
+            android:textColor="#F0F0F0"
+            android:buttonTint="#F0A500"
+            android:checked="true"
+            android:layout_marginEnd="16dp" />
+
+        <RadioButton
+            android:id="@+id/rbDozen"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="per dozen"
+            android:textColor="#F0F0F0"
+            android:buttonTint="#F0A500" />
+
+    </RadioGroup>
+
+    <!-- Category -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CATEGORY"
+        android:textColor="#9090AA"
+        android:textSize="11sp"
+        android:letterSpacing="0.1"
+        android:layout_marginBottom="6dp" />
+
+    <RadioGroup
+        android:id="@+id/rgCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="20dp">
+
+        <RadioButton
+            android:id="@+id/rbVegetable"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🥦 Vegetable"
+            android:textColor="#F0F0F0"
+            android:buttonTint="#F0A500"
+            android:checked="true"
+            android:layout_marginEnd="16dp" />
+
+        <RadioButton
+            android:id="@+id/rbFruit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🍉 Fruit"
+            android:textColor="#F0F0F0"
+            android:buttonTint="#F0A500" />
+
+    </RadioGroup>
+
+    <!-- Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCancel"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="Cancel"
+            android:textColor="#F0A500"
+            android:layout_marginEnd="8dp"
+            app:backgroundTint="#2A2A40"
+            app:cornerRadius="24dp"
+            app:strokeColor="#F0A500"
+            app:strokeWidth="1dp"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAddItem"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="Add Item"
+            android:textColor="#0F0F1A"
+            android:textStyle="bold"
+            app:backgroundTint="#F0A500"
+            app:cornerRadius="24dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

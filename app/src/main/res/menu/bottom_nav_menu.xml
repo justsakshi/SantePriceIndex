@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_price_watch"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="@string/nav_price_watch" />
+
+    <item
+        android:id="@+id/nav_profit_calc"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="@string/nav_profit_calc" />
+
+    <item
+        android:id="@+id/nav_trends"
+        android:icon="@android:drawable/stat_sys_upload"
+        android:title="@string/nav_trends" />
+
+</menu>

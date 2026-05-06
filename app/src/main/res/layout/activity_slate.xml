@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/slateRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <LinearLayout
+            android:id="@+id/slateHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="20dp"
+            android:paddingBottom="12dp"
+            android:background="#000000">
+
+            <TextView
+                android:id="@+id/tvSlateTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🛒 Today's Prices"
+                android:textColor="#FFD700"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-condensed" />
+
+            <TextView
+                android:id="@+id/tvSlateSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Village Market · Fair Prices"
+                android:textColor="#FFF176"
+                android:textSize="15sp"
+                android:layout_marginTop="2dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:background="#FFD700"
+                android:layout_marginTop="12dp" />
+
+        </LinearLayout>
+
+        <!-- Price grid -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/slateRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:paddingBottom="60dp" />
+
+    </LinearLayout>
+
+    <!-- Close button overlay -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCloseSlate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_margin="20dp"
+        android:text="← Exit Price Board"
+        android:textColor="#000000"
+        android:visibility="visible"
+        app:backgroundTint="#FFD700"
+        app:cornerRadius="24dp" />
+
+</FrameLayout>
